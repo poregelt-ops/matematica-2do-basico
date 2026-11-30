@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S04 Gimnasio · Productos notables</title><link rel="icon" href="logo-educaguate.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet"><style>
+:root{--mo:#1B2A4A;--ro:#F57C00;--ce:#2563EB;--mo2:#22355e;--bg:#f3f4f6;--ink:#1B2A4A;--mut:#4b5563;--ok:#1f9d55;--bad:#d63b3b;--card:#fff;--rad:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:var(--mo)}
+.top{background:linear-gradient(120deg,var(--mo) 0%,var(--mo2) 60%,#121d35 100%);color:#fff;position:relative;overflow:hidden}
+.top:after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--ro) 0%,transparent 70%);opacity:.45}
+.top:before{content:"";position:absolute;left:-80px;bottom:-120px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--ce) 0%,transparent 70%);opacity:.35}
+.brand{display:flex;align-items:center;gap:12px;padding:14px 28px;font-size:14px;letter-spacing:.3px;opacity:.95;position:relative;z-index:1}
+.brand .dot{width:34px;height:34px;border-radius:10px;background:#fff;color:var(--mo);display:grid;place-items:center;font-weight:900}
+.hero{max-width:1080px;margin:0 auto;padding:18px 28px 40px;position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:700}
+.chip.hot{background:var(--ro);border-color:var(--ro)}
+.hero h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:6px 0 10px}
+.hero p{max-width:780px;opacity:.92;margin:0}
+.comp{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--ce);text-transform:uppercase;letter-spacing:1px;font-size:13px}
+main{max-width:1080px;margin:-22px auto 40px;padding:0 20px;position:relative;z-index:2}
+.card{background:var(--card);border-radius:var(--rad);box-shadow:0 6px 24px rgba(27,42,74,.10);padding:26px 28px;margin-bottom:22px}
+.card h2{margin:0 0 14px;color:var(--mo);font-size:24px;display:flex;align-items:center;gap:10px}
+.card h2 .n{background:var(--mo);color:#fff;border-radius:10px;min-width:34px;height:34px;display:inline-grid;place-items:center;font-size:17px}
+.card h3{color:var(--mo);margin:18px 0 8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.card{padding:20px}body{font-size:16px}}
+.obj li{margin:4px 0}
+.hook{border-left:6px solid var(--ro);background:linear-gradient(90deg,#fff1e0,#fff)}
+.formula{background:#eef2fb;border:2px dashed var(--mo);border-radius:12px;padding:12px 16px;margin:12px 0;font-size:1.08em;text-align:center;font-weight:700;color:var(--mo2);overflow-x:auto}
+.callout{border-radius:12px;padding:12px 16px 12px 46px;margin:12px 0;position:relative}
+.callout:before{position:absolute;left:14px;top:10px;font-size:20px}
+.callout.tip{background:#e8eefc;border:1px solid var(--ce)}.callout.tip:before{content:"💡"}
+.callout.warn{background:#fff3e6;border:1px solid var(--ro)}.callout.warn:before{content:"⚠️"}
+.tbl{border-collapse:collapse;margin:12px 0;width:100%;font-size:.95em;background:#fff}
+.tbl th,.tbl td{border:1px solid #d9e0ee;padding:7px 10px;text-align:center}
+.tbl th{background:var(--mo);color:#fff}
+.tbl tr:nth-child(even) td{background:#f6f8fc}
+.tbl.area th{background:var(--ce);color:var(--ink)}
+.wrap{overflow-x:auto}
+pre.vert{background:#1B2A4A;color:#fff;border-radius:12px;padding:14px;font-size:1.05em;display:inline-block}
+svg.fig{max-width:360px;width:100%;display:block;margin:12px auto}
+.anatomy{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.anatomy div{text-align:center;font-size:13px;font-weight:700;color:var(--mut)}
+.anatomy .tag{display:block;font-size:26px;padding:6px 16px;border-radius:12px;color:#fff;margin-bottom:4px}
+.t1{background:var(--ro)}.t2{background:var(--mo)}.t3{background:var(--ce);color:var(--ink)!important}.t4{background:#f5a623}
+.sqdiagram{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 2fr;width:200px;height:200px;margin:14px auto;border:3px solid var(--mo);font-weight:800}
+.sqdiagram div{display:flex;align-items:center;justify-content:center;border:1px solid #fff}
+.sqdiagram .q1{background:var(--mo);color:#fff;grid-row:2;grid-column:1}.sqdiagram .q2{background:var(--ro);color:#fff;grid-row:2;grid-column:2}
+.sqdiagram .q3{background:var(--ro);color:#fff;grid-row:1;grid-column:1}.sqdiagram .q4{background:var(--ce);grid-row:1;grid-column:2}
+.maya-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:1.1em;margin:10px 0}
+.maya-legend span{background:#eef2fb;padding:6px 14px;border-radius:10px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.toc a{background:#eef2fb;border-radius:99px;padding:6px 14px;text-decoration:none;font-weight:700;font-size:14px}
+.toc a:hover{background:var(--mo);color:#fff}
+.ex{border:1px solid #dfe6f3;border-radius:14px;padding:16px 18px;margin:14px 0;background:#fbfcff}
+.ex .p{font-weight:800}
+.ex ol{margin:10px 0 6px}
+.ex ol li{display:none;margin:4px 0}
+.ex ol li.show{display:list-item;animation:fade .35s}
+.ex .res{display:none;background:#e7f7ee;border-radius:10px;padding:8px 12px;font-weight:800;color:#13693a}
+.ex .res.show{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1}}
+.btn{background:var(--mo);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-weight:800;font-family:inherit;font-size:15px;cursor:pointer;transition:.15s}
+.btn:hover{background:var(--mo2);transform:translateY(-1px)}
+.btn.ro{background:var(--ro)}.btn.ro:hover{background:#c25e00}
+.btn.ghost{background:#fff;color:var(--mo);border:2px solid var(--mo)}
+.btn.sm{padding:6px 12px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.mc{display:grid;gap:8px;margin:10px 0}
+.mc button{text-align:left;background:#fff;border:2px solid #d9e0ee;border-radius:12px;padding:10px 14px;font-family:inherit;font-size:16px;cursor:pointer;transition:.15s}
+.mc button:hover{border-color:var(--mo)}
+.mc button.ok{border-color:var(--ok);background:#e7f7ee}
+.mc button.bad{border-color:var(--bad);background:#fdecec}
+.fb{margin-top:8px;font-weight:700;border-radius:10px;padding:8px 12px;display:none}
+.fb.ok{display:block;background:#e7f7ee;color:#13693a}
+.fb.bad{display:block;background:#fdecec;color:#9b1c1c}
+.fb.info{display:block;background:#e8eefc;color:#1e40af}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.route div{background:#f6f8fc;border-radius:14px;padding:14px;text-align:center;font-weight:700;font-size:14px;border-top:5px solid var(--ce)}
+.route div.me{border-top-color:var(--ro);background:#fff1e0}
+.route div b{display:block;font-size:26px}
+.notes textarea,.notes input,textarea.ans,input.ans{width:100%;border:2px solid #d9e0ee;border-radius:10px;padding:10px;font-family:inherit;font-size:16px}
+textarea.ans{min-height:70px}
+.cnb{font-size:.92em;color:var(--mut)}
+.cnb b{color:var(--ink)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
+.app{width:100%;min-height:420px;border-radius:14px;overflow:hidden;border:2px solid #dfe6f3;background:#fff}
+.app iframe{width:100%;height:100%;min-height:560px;border:0;display:block}
+.steps li{margin:8px 0;padding-left:4px}
+.steps li::marker{color:var(--ro);font-weight:900}
+.obs td{text-align:left}.obs td:first-child{width:45%;font-weight:700;background:#f6f8fc}
+.obs input{width:100%;border:1px solid #d9e0ee;border-radius:8px;padding:8px;font-family:inherit;font-size:15px}
+details.fallback{margin-top:12px;background:#fff8e6;border:1px solid #f5d27a;border-radius:12px;padding:10px 14px}
+details.fallback summary{cursor:pointer;font-weight:800}
+code{background:#eef2fb;border-radius:6px;padding:1px 6px;font-family:Consolas,monospace;font-size:.92em}
+.cmdlist code{display:block;margin:3px 0;padding:4px 8px}
+.score{position:sticky;top:0;z-index:5;background:#fff;border-radius:0 0 16px 16px;box-shadow:0 6px 18px rgba(27,42,74,.12);padding:12px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.bar{flex:1;min-width:160px;height:14px;background:#eaeff8;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ce),var(--mo),var(--ro));transition:width .5s}
+.pts{font-weight:900;color:var(--mo);font-size:20px}
+.item{border:2px solid #e8edf7;border-radius:16px;padding:18px 20px;margin:14px 0;background:#fff;transition:.2s}
+.item.done{border-color:var(--ok);background:#f6fcf8}
+.item.fail{border-color:#f0b4b4}
+.item .q{font-weight:700;margin-bottom:8px}
+.item .num{display:inline-grid;place-items:center;background:var(--ro);color:#fff;border-radius:8px;width:28px;height:28px;font-weight:900;margin-right:8px;font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row input.ans{flex:1;min-width:180px}
+.kbd{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.kbd button{background:#eef2fb;border:1px solid #d9e0ee;border-radius:8px;padding:4px 10px;font-size:15px;cursor:pointer;font-family:inherit}
+.sol{display:none;margin-top:8px;background:#eef2fb;border-radius:10px;padding:8px 12px}
+.sol.show{display:block}
+.medal{font-size:46px;text-align:center}
+.wd{background:#fafbff;border:2px solid #dfe6f3;border-radius:14px;padding:16px}
+.wd label{font-weight:700}
+.wd input[type=number],.wd input[type=text],.wd select{border:2px solid #d9e0ee;border-radius:8px;padding:6px 8px;font-family:inherit;font-size:15px}
+.flex{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:#eef2fb;font-weight:700;font-size:14px;margin:2px}
+.big{font-size:22px;font-weight:900;color:var(--mo)}
+@media print{
+ body{background:#fff;font-size:12pt}
+ .top{background:var(--mo)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .noprint,.btn,.kbd,.score,details.fallback,.app{display:none!important}
+ .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+ .ex ol li,.ex .res,.sol{display:block!important}
+ main{margin-top:0}
+}
+.brand .logo{height:58px;width:auto;background:#fff;border-radius:12px;padding:4px 6px;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:0 0 auto}.btn.ro,.item .num,.sqdiagram .q2,.sqdiagram .q3,.chip.hot{color:#1B2A4A}.top .comp{color:#9db9f7}</style></head><body><header class="top"><div class="brand"><img class="logo" src="logo-educaguate.jpg" alt="Logotipo del Colegio EducaGuate Virtual" width="237" height="360"><span>Colegio EducaGuate Virtual · Matemáticas · Segundo Básico</span></div><div class="hero"><div class="chips"><span class="chip hot">Semana 04</span><span class="chip">Unidad I</span><span class="chip">Indicador 1.1</span></div><div class="comp">🏋️ Gimnasio Matemático</div><h1>Productos notables</h1><p>Práctica guiada con retroalimentación inmediata. Cada ejercicio correcto al primer intento vale 10 puntos; al segundo, 5. Puedes pedir una pista y ver la solución.</p></div></header><div class="score noprint"><span>🏋️ <b>Gimnasio</b></span><div class="bar"><i id="bar"></i></div><span class="pts" id="pts">0 pts</span><span id="cnt"></span><button class="btn sm ghost" onclick="location.reload()">↺ Reiniciar</button></div><main style="margin-top:16px"><div class="card"><h2>📌 Instrucciones</h2><ul><li>Escribe tu respuesta y presiona <b>Comprobar</b> (o Enter).</li><li>Para potencias usa <code>^</code> (por ejemplo <code>3x^2-2x+5</code>); para raíces usa <code>√</code> o <code>sqrt()</code>. Puedes usar el teclado de símbolos.</li><li>Para decimales puedes usar punto o coma. Para coordenadas escribe <code>(x,y)</code>.</li><li>Si fallas, aparece una pista. Al segundo intento puedes ver la solución completa.</li></ul></div><div id="items"></div><div class="card" id="fin" style="display:none"><div class="medal" id="medal"></div><h2 style="justify-content:center" id="fint"></h2><p style="text-align:center" id="finp"></p><div class="notes grid2"><div><label>Nombre:</label><input class="ans"></div><div><label>Fecha:</label><input class="ans" type="date"></div></div><div class="row noprint" style="justify-content:center;margin-top:12px"><button class="btn ro" onclick="window.print()">📄 Exportar resultados a PDF</button><button class="btn ghost" onclick="location.reload()">Practicar de nuevo</button></div></div><div class="card"><h2>🧭 Tu ruta de la semana</h2><div class="route"><div class=""><b>📘</b>1. Guía Interactiva</div><div class=""><b>🔬</b>2. Laboratorio Visual</div><div class="me"><b>🏋️</b>3. Gimnasio Matemático</div><div class=""><b>🎯</b>4. Reto Aplicado</div><div class=""><b>💬</b>5. Foro de Estrategias</div><div class=""><b>✅</b>6. Comprobación Rápida</div></div></div></main><footer>Colegio EducaGuate Virtual · Matemáticas Segundo Básico · CNB Guatemala · Ciclo 2027</footer><script>
+const SUP={'²':'^2','³':'^3','⁴':'^4','⁵':'^5','⁶':'^6','⁷':'^7'};
+function norm(s){s=String(s).trim();for(const k in SUP)s=s.split(k).join(SUP[k]);
+ return s.replace(/[−–—]/g,'-').replace(/[·×]/g,'*').replace(/÷/g,'/').replace(/,/g,'.').replace(/√/g,'sqrt').replace(/raiz/gi,'sqrt').replace(/\s+/g,'');}
+function tokenize(s){const t=[];let i=0;while(i<s.length){const c=s[i];
+ if(/[0-9.]/.test(c)){let j=i;while(j<s.length&&/[0-9.]/.test(s[j]))j++;t.push({k:'n',v:parseFloat(s.slice(i,j))});i=j;continue}
+ if(s.startsWith('sqrt',i)){t.push({k:'f',v:'sqrt'});i+=4;continue}
+ if(/[a-zA-Z]/.test(c)){t.push({k:'v',v:c});i++;continue}
+ if('+-*/^()'.includes(c)){t.push({k:'o',v:c});i++;continue}
+ throw 'sym'}
+ const o=[];for(let k=0;k<t.length;k++){const a=t[k],b=o[o.length-1];
+  if(b&&(b.k==='n'||b.k==='v'||(b.k==='o'&&b.v===')'))&&(a.k==='n'||a.k==='v'||a.k==='f'||(a.k==='o'&&a.v==='(')))o.push({k:'o',v:'*'});o.push(a)}return o}
+function parse(tk,env){let p=0;const pk=()=>tk[p],nx=()=>tk[p++];
+ function E(){let v=T();while(pk()&&pk().k==='o'&&(pk().v==='+'||pk().v==='-')){const o=nx().v,r=T();v=o==='+'?v+r:v-r}return v}
+ function T(){let v=U();while(pk()&&pk().k==='o'&&(pk().v==='*'||pk().v==='/')){const o=nx().v,r=U();v=o==='*'?v*r:v/r}return v}
+ function U(){if(pk()&&pk().k==='o'&&pk().v==='-'){nx();return -U()}if(pk()&&pk().k==='o'&&pk().v==='+'){nx();return U()}return P()}
+ function P(){let b=A();if(pk()&&pk().k==='o'&&pk().v==='^'){nx();const e=U();return Math.pow(b,e)}return b}
+ function A(){const a=nx();if(!a)throw 'end';
+  if(a.k==='n')return a.v;if(a.k==='v'){if(!(a.v in env))throw 'var';return env[a.v]}
+  if(a.k==='f'){const x=A();return Math.sqrt(x)}
+  if(a.k==='o'&&a.v==='('){const v=E();const c=nx();if(!c||c.v!==')')throw 'par';return v}throw 'bad'}
+ const v=E();if(p<tk.length)throw 'rest';return v}
+function vars(s){return [...new Set((s.replace(/sqrt/g,'').match(/[a-zA-Z]/g)||[]))]}
+function topTerms(s){let d=0,n=1;for(let i=0;i<s.length;i++){const c=s[i];if(c==='(')d++;else if(c===')')d--;else if(d===0&&(c==='+'||c==='-')&&i>0&&s[i-1]!=='^'&&s[i-1]!=='*'&&s[i-1]!=='/')n++}return n}
+function exprEq(stu,exp){const a=norm(stu),b=norm(exp);if(!a)return {ok:false,msg:'Escribe una respuesta.'};
+ const vs=[...new Set([...vars(a),...vars(b)])];
+ for(let k=0;k<6;k++){const env={};vs.forEach((v,i)=>env[v]=0.7+((k*7+i*3)%11)/3.7*(i%2?-1:1));
+  let x,y;try{x=parse(tokenize(a),env)}catch(e){return {ok:false,msg:'No pude leer tu expresión. Revisa los signos y paréntesis.'}}
+  y=parse(tokenize(b),env);if(!isFinite(x)||Math.abs(x-y)>1e-6*Math.max(1,Math.abs(y)))return {ok:false}}
+ if(!/[()]/.test(b)&&/\(/.test(a))return {ok:false,msg:'Es equivalente, pero desarrolla y reduce la expresión (sin paréntesis).'};
+ if(topTerms(a)>topTerms(b))return {ok:false,msg:'Es equivalente, pero aún puedes reducir términos semejantes.'};
+ return {ok:true}}
+function numEq(stu,exp,tol){let s=norm(stu);if(!s)return {ok:false,msg:'Escribe un número.'};let v;
+ try{v=parse(tokenize(s),{})}catch(e){return {ok:false,msg:'Escribe solo un número (usa punto o coma decimal).'}}
+ return {ok:Math.abs(v-exp)<=Math.max(tol,1e-9)}}
+function txtNorm(s){return norm(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[\^*]/g,'')}
+function txtEq(stu,list){const s=txtNorm(stu);return {ok:list.some(x=>txtNorm(x)===s)}}
+const IT=[{"q": "Resuelve y reduce: (x + 5)<sup>2</sup>", "k": "expr", "hint": "", "sol": "x<sup>2</sup> + 10x + 25", "tol": 0.01, "a": "x^2+10x+25"}, {"q": "Resuelve y reduce: (2y − 3)<sup>2</sup>", "k": "expr", "hint": "", "sol": "4y<sup>2</sup> − 12y + 9", "tol": 0.01, "a": "4y^2-12y+9"}, {"q": "Resuelve y reduce: (4a + b)<sup>2</sup>", "k": "expr", "hint": "", "sol": "16a<sup>2</sup> + 8ab + b<sup>2</sup>", "tol": 0.01, "a": "16a^2+8ab+b^2"}, {"q": "Resuelve y reduce: (x + 6)(x − 6)", "k": "expr", "hint": "", "sol": "x<sup>2</sup> − 36", "tol": 0.01, "a": "x^2-36"}, {"q": "Resuelve y reduce: (3m − 2n)(3m + 2n)", "k": "expr", "hint": "", "sol": "9m<sup>2</sup> − 4n<sup>2</sup>", "tol": 0.01, "a": "9m^2-4n^2"}, {"q": "Resuelve y reduce: (x + 4)(x + 9)", "k": "expr", "hint": "", "sol": "x<sup>2</sup> + 13x + 36", "tol": 0.01, "a": "x^2+13x+36"}, {"q": "Resuelve y reduce: (y − 7)(y + 2)", "k": "expr", "hint": "", "sol": "y<sup>2</sup> − 5y − 14", "tol": 0.01, "a": "y^2-5y-14"}, {"q": "Resuelve y reduce: (x<sup>2</sup> + 1)<sup>2</sup>", "k": "expr", "hint": "", "sol": "x<sup>4</sup> + 2x<sup>2</sup> + 1", "tol": 0.01, "a": "x^4+2x^2+1"}, {"q": "Calcula 41<sup>2</sup> usando (40 + 1)<sup>2</sup>", "k": "num", "hint": "", "sol": "1600 + 80 + 1 = 1681", "tol": 0.01, "a": 1681}, {"q": "Calcula 52 × 48 usando (50 + 2)(50 − 2)", "k": "num", "hint": "", "sol": "2500 − 4 = 2496", "tol": 0.01, "a": 2496}];
+let PTS=0,DONE=0;const MAX=IT.length*10;const ST=IT.map(()=>({tries:0,done:false}));
+function sh(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const KB=['^','√(',')','(','−','²','/','.'];
+function render(){document.getElementById('items').innerHTML=IT.map((it,i)=>{let inp;
+ if(it.k==='mc')inp=`<div class="mc">${sh(it.opts.map((o,k)=>[o,k])).map(([o,k])=>`<button data-ok="${k===0?1:0}" onclick="chkmc(${i},this)">${o}</button>`).join('')}</div>`;
+ else inp=`<div class="row"><input class="ans" id="in${i}" autocomplete="off" placeholder="${it.k==='num'?'Escribe un número':'Escribe tu respuesta'}" onkeydown="if(event.key==='Enter')chk(${i})"><button class="btn" onclick="chk(${i})">Comprobar</button></div>`+(it.k==='expr'?`<div class="kbd noprint">${KB.map(k=>`<button onclick="kb(${i},'${k}')">${k}</button>`).join('')}</div>`:'');
+ return `<div class="item" id="it${i}"><div class="q"><span class="num">${i+1}</span>${it.q}</div>${inp}<div class="fb" id="fb${i}"></div><div class="row noprint" style="margin-top:6px"><button class="btn sm ghost" id="hb${i}" style="display:none" onclick="hint(${i})">💡 Pista</button><button class="btn sm ghost" id="sb${i}" style="display:none" onclick="sol(${i})">👁 Ver solución</button></div><div class="sol" id="so${i}"><b>Solución:</b> ${it.sol}</div></div>`}).join('');upd()}
+function kb(i,k){const t=document.getElementById('in'+i);t.value+=k==='−'?'-':k;t.focus()}
+function hint(i){const f=document.getElementById('fb'+i);f.className='fb info';f.innerHTML='💡 '+(IT[i].hint||'Revisa el procedimiento de la guía.')}
+function sol(i){document.getElementById('so'+i).classList.add('show')}
+function result(i,ok,msg){const s=ST[i],f=document.getElementById('fb'+i),b=document.getElementById('it'+i);if(s.done)return;
+ if(msg&&!ok&&(msg.indexOf('equivalente')>=0||msg.indexOf('Escribe')===0||msg.indexOf('No pude')===0)){f.className='fb info';f.textContent='ℹ️ '+msg;return}
+ s.tries++;if(ok){s.done=true;const p=s.tries===1?10:s.tries===2?5:0;PTS+=p;DONE++;b.className='item done';f.className='fb ok';f.innerHTML=`✔ ¡Correcto! +${p} pts`;document.getElementById('sb'+i).style.display='inline-block';document.getElementById('hb'+i).style.display='none';sol(i)}
+ else{b.className='item fail';f.className='fb bad';f.innerHTML='✘ '+(msg||'Aún no. ')+(IT[i].hint?' Usa la pista si la necesitas.':'');document.getElementById('hb'+i).style.display='inline-block';if(s.tries>=2)document.getElementById('sb'+i).style.display='inline-block'}
+ upd()}
+function chk(i){const it=IT[i],v=document.getElementById('in'+i).value;let r;
+ if(it.k==='num')r=numEq(v,it.a,it.tol);else if(it.k==='expr')r=exprEq(v,it.a);else r=txtEq(v,it.a);result(i,r.ok,r.msg)}
+function chkmc(i,btn){if(ST[i].done)return;const ok=btn.dataset.ok==='1';btn.classList.add(ok?'ok':'bad');result(i,ok)}
+function upd(){document.getElementById('pts').textContent=PTS+' / '+MAX+' pts';document.getElementById('cnt').textContent=DONE+' de '+IT.length+' resueltos';document.getElementById('bar').style.width=(DONE/IT.length*100)+'%';
+ if(DONE===IT.length){const f=document.getElementById('fin');f.style.display='block';const pc=PTS/MAX;document.getElementById('medal').textContent=pc>=.9?'🏆':pc>=.7?'🥈':'💪';
+  document.getElementById('fint').textContent=pc>=.9?'¡Excelente entrenamiento!':pc>=.7?'¡Muy bien! Sigue practicando':'¡Completaste el gimnasio!';
+  document.getElementById('finp').innerHTML=`Obtuviste <b>${PTS} de ${MAX}</b> puntos. ${pc<.7?'Repasa la guía y vuelve a intentarlo para mejorar tu marca.':'Ya estás listo para la Comprobación Rápida.'}`;f.scrollIntoView({behavior:'smooth'})}}
+render();
+</script></body></html>
